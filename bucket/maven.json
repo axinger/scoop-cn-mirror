@@ -1,14 +1,14 @@
 {
-  "version": "3.10.2",
+  "version": "3.10.3",
   "description": "Software project management and comprehension tool",
   "homepage": "https://maven.apache.org/",
   "license": "Apache-2.0",
   "suggest": {
     "JDK": "java/openjdk"
   },
-  "url": "https://mirrors.tuna.tsinghua.edu.cn/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip",
-  "hash": "7d69999d218e025cf1c14691ba748a09706e47999bd505009403cef9d757c2df",
-  "extract_dir": "apache-maven-3.10.2",
+  "url": "https://mirrors.tuna.tsinghua.edu.cn/apache/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.zip",
+  "hash": "2de8fb0ea3128cf57d070602a2aa05821647943e1e09bd36f29eb1f7b2bd935d",
+  "extract_dir": "apache-maven-3.10.3",
   "env_add_path": "bin",
   "persist": [
     "conf",
